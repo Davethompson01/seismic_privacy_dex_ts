@@ -1,6 +1,7 @@
 import logo from "../assets/logo.png";
 import { CiSettings } from "react-icons/ci";
 import { IoRefresh } from "react-icons/io5";
+import { ConnectButton } from "@rainbow-me/rainbowkit";
 
 const Navbar = () => {
   return (
@@ -24,8 +25,9 @@ const Navbar = () => {
           </button>
 
           {/* Connect Wallet */}
-          <button className="bg-[#876878] text-white px-4 py-2 rounded-lg text-sm font-medium hover:opacity-90 transition">
-            Connect Wallet
+          <button className=" text-white px-4 py-2 rounded-lg text-sm font-medium hover:opacity-90 transition">
+            <ConnectButton />
+            {/* Connect Wallet */}
           </button>
         </div>
       </div>

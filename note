@@ -1,0 +1,3 @@
+I’ve been testing the Seismic Shielded Wallet and fetching native SEI balances using wallet.getBalance() and useSignedReadContract. The code works on my end, but I keep running into an RPC/typed-data bug on certain calls.
+It seems to fail mostly when the typed transaction payload is manually constructed or when calling the local devnet, giving:
+DecodeError("Failed to deserialize message")
